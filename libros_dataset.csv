@@ -1,0 +1,21 @@
+id,titulo,autor,genero,calificacion
+1,Cien años de soledad,Gabriel García Márquez,Realismo mágico,9.5
+2,1984,George Orwell,Distopía,9.0
+3,Orgullo y prejuicio,Jane Austen,Romance,8.7
+4,El principito,Antoine de Saint-Exupéry,Fábula,9.3
+5,Don Quijote de la Mancha,Miguel de Cervantes,Clásico,8.9
+6,Crónica de una muerte anunciada,Gabriel García Márquez,Realismo mágico,8.8
+7,Matar a un ruiseñor,Harper Lee,Drama social,9.2
+8,Rayuela,Julio Cortázar,Experimental,8.5
+9,Fahrenheit 451,Ray Bradbury,Distopía,8.7
+10,La sombra del viento,Carlos Ruiz Zafón,Misterio,9.0
+11,Los juegos del hambre,Suzanne Collins,Distopía,8.6
+12,Harry Potter y la piedra filosofal,J.K. Rowling,Fantasía,9.4
+13,El código Da Vinci,Dan Brown,Thriller,8.2
+14,It,Stephen King,Terror,8.1
+15,El resplandor,Stephen King,Terror,8.3
+16,El señor de los anillos,J.R.R. Tolkien,Fantasía épica,9.6
+17,Dune,Frank Herbert,Ciencia ficción,9.1
+18,Drácula,Bram Stoker,Terror gótico,8.4
+19,Frankenstein,Mary Shelley,Terror gótico,8.5
+20,La metamorfosis,Franz Kafka,Existencialismo,8.0
